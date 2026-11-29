@@ -1,54 +1,10 @@
 {
     "version":  3,
     "timezone":  "Asia/Shanghai",
-    "updated_at":  "2026-10-31T12:00:00+08:00",
+    "updated_at":  "2026-11-29T12:00:00+08:00",
     "events":  [
                    {
-                       "date":  "2026-11-02",
-                       "start":  "10:00",
-                       "end":  "11:40",
-                       "title":  "大学体育（一）",
-                       "location":  "宝盖300米篮球场5",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-02",
-                       "start":  "14:00",
-                       "end":  "15:40",
-                       "title":  "高等数学A（一）",
-                       "location":  "宝教三501",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-02",
-                       "start":  "15:55",
-                       "end":  "17:35",
-                       "title":  "军事理论",
-                       "location":  "宝教二408",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-02",
-                       "start":  "19:30",
-                       "end":  "21:05",
-                       "title":  "晚自习",
-                       "location":  "地点待班级通知",
-                       "kind":  "study",
-                       "reminder_minutes":  15,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-03",
+                       "date":  "2026-12-01",
                        "start":  "08:00",
                        "end":  "09:40",
                        "title":  "大学英语（一）",
@@ -59,7 +15,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-03",
+                       "date":  "2026-12-01",
                        "start":  "10:00",
                        "end":  "11:40",
                        "title":  "电路分析基础",
@@ -70,315 +26,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-03",
-                       "start":  "14:00",
-                       "end":  "15:40",
-                       "title":  "大学英语（一）",
-                       "location":  "宝实A515 语音室",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-03",
-                       "start":  "19:30",
-                       "end":  "21:05",
-                       "title":  "晚自习",
-                       "location":  "地点待班级通知",
-                       "kind":  "study",
-                       "reminder_minutes":  15,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-04",
-                       "start":  "08:00",
-                       "end":  "09:40",
-                       "title":  "高等数学A（一）",
-                       "location":  "宝教三501",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-04",
-                       "start":  "10:00",
-                       "end":  "11:40",
-                       "title":  "人工智能通识与应用",
-                       "location":  "宝教一406",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-04",
-                       "start":  "19:30",
-                       "end":  "21:05",
-                       "title":  "晚自习",
-                       "location":  "地点待班级通知",
-                       "kind":  "study",
-                       "reminder_minutes":  15,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-05",
-                       "start":  "08:00",
-                       "end":  "09:40",
-                       "title":  "大学英语（一）",
-                       "location":  "宝教一106",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-05",
-                       "start":  "14:00",
-                       "end":  "15:40",
-                       "title":  "专业导论与学涯规划指导",
-                       "location":  "宝教三503",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-05",
-                       "start":  "15:55",
-                       "end":  "17:35",
-                       "title":  "计算机应用技术",
-                       "location":  "宝实A407 计算机实验室五",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-05",
-                       "start":  "19:30",
-                       "end":  "21:05",
-                       "title":  "晚自习",
-                       "location":  "地点待班级通知",
-                       "kind":  "study",
-                       "reminder_minutes":  15,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-06",
-                       "start":  "10:00",
-                       "end":  "11:40",
-                       "title":  "高等数学A（一）",
-                       "location":  "宝教一306",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-06",
-                       "start":  "15:55",
-                       "end":  "17:35",
-                       "title":  "思想道德与法治",
-                       "location":  "宝教三205",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-09",
-                       "start":  "10:00",
-                       "end":  "11:40",
-                       "title":  "大学体育（一）",
-                       "location":  "宝盖300米篮球场5",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-09",
-                       "start":  "14:00",
-                       "end":  "15:40",
-                       "title":  "高等数学A（一）",
-                       "location":  "宝教三501",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-09",
-                       "start":  "15:55",
-                       "end":  "17:35",
-                       "title":  "军事理论",
-                       "location":  "宝教二408",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-09",
-                       "start":  "19:30",
-                       "end":  "21:05",
-                       "title":  "晚自习",
-                       "location":  "地点待班级通知",
-                       "kind":  "study",
-                       "reminder_minutes":  15,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-10",
-                       "start":  "08:00",
-                       "end":  "09:40",
-                       "title":  "大学英语（一）",
-                       "location":  "宝教一106",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-10",
-                       "start":  "10:00",
-                       "end":  "11:40",
-                       "title":  "电路分析基础",
-                       "location":  "宝教三503",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-10",
-                       "start":  "19:30",
-                       "end":  "21:05",
-                       "title":  "晚自习",
-                       "location":  "地点待班级通知",
-                       "kind":  "study",
-                       "reminder_minutes":  15,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-11",
-                       "start":  "08:00",
-                       "end":  "09:40",
-                       "title":  "高等数学A（一）",
-                       "location":  "宝教三501",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-11",
-                       "start":  "10:00",
-                       "end":  "11:40",
-                       "title":  "人工智能通识与应用",
-                       "location":  "宝教一406",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-11",
-                       "start":  "19:30",
-                       "end":  "21:05",
-                       "title":  "晚自习",
-                       "location":  "地点待班级通知",
-                       "kind":  "study",
-                       "reminder_minutes":  15,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-12",
-                       "start":  "19:30",
-                       "end":  "21:05",
-                       "title":  "晚自习",
-                       "location":  "地点待班级通知",
-                       "kind":  "study",
-                       "reminder_minutes":  15,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-16",
-                       "start":  "10:00",
-                       "end":  "11:40",
-                       "title":  "大学体育（一）",
-                       "location":  "宝盖300米篮球场5",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-16",
-                       "start":  "14:00",
-                       "end":  "15:40",
-                       "title":  "高等数学A（一）",
-                       "location":  "宝教三501",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-16",
-                       "start":  "15:55",
-                       "end":  "17:35",
-                       "title":  "军事理论",
-                       "location":  "宝教二408",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-16",
-                       "start":  "19:30",
-                       "end":  "21:05",
-                       "title":  "晚自习",
-                       "location":  "地点待班级通知",
-                       "kind":  "study",
-                       "reminder_minutes":  15,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-17",
-                       "start":  "08:00",
-                       "end":  "09:40",
-                       "title":  "大学英语（一）",
-                       "location":  "宝教一106",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-17",
-                       "start":  "10:00",
-                       "end":  "11:40",
-                       "title":  "电路分析基础",
-                       "location":  "宝教三503",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-17",
+                       "date":  "2026-12-01",
                        "start":  "14:00",
                        "end":  "15:40",
                        "title":  "思想道德与法治",
@@ -389,7 +37,18 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-17",
+                       "date":  "2026-12-01",
+                       "start":  "15:55",
+                       "end":  "17:35",
+                       "title":  "人工智能通识与应用",
+                       "location":  "宝实A408 计算机实验室六",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-01",
                        "start":  "19:30",
                        "end":  "21:05",
                        "title":  "晚自习",
@@ -400,7 +59,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-18",
+                       "date":  "2026-12-02",
                        "start":  "08:00",
                        "end":  "09:40",
                        "title":  "高等数学A（一）",
@@ -411,7 +70,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-18",
+                       "date":  "2026-12-02",
                        "start":  "10:00",
                        "end":  "11:40",
                        "title":  "人工智能通识与应用",
@@ -422,7 +81,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-18",
+                       "date":  "2026-12-02",
                        "start":  "19:30",
                        "end":  "21:05",
                        "title":  "晚自习",
@@ -433,29 +92,18 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-19",
+                       "date":  "2026-12-03",
                        "start":  "08:00",
                        "end":  "09:40",
-                       "title":  "大学英语（一）",
-                       "location":  "宝教一106",
+                       "title":  "思想道德与法治",
+                       "location":  "宝教三506",
                        "kind":  "class",
                        "reminder_minutes":  30,
                        "status":  "confirmed",
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-19",
-                       "start":  "10:00",
-                       "end":  "11:40",
-                       "title":  "形势与政策B",
-                       "location":  "宝教三202",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-19",
+                       "date":  "2026-12-03",
                        "start":  "14:00",
                        "end":  "15:40",
                        "title":  "专业导论与学涯规划指导",
@@ -466,7 +114,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-19",
+                       "date":  "2026-12-03",
                        "start":  "15:55",
                        "end":  "17:35",
                        "title":  "计算机应用技术",
@@ -477,7 +125,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-19",
+                       "date":  "2026-12-03",
                        "start":  "19:30",
                        "end":  "21:05",
                        "title":  "晚自习",
@@ -488,7 +136,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-20",
+                       "date":  "2026-12-04",
                        "start":  "10:00",
                        "end":  "11:40",
                        "title":  "高等数学A（一）",
@@ -499,7 +147,18 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-20",
+                       "date":  "2026-12-04",
+                       "start":  "14:00",
+                       "end":  "15:40",
+                       "title":  "电路分析基础",
+                       "location":  "宝实A408 计算机实验室六",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-04",
                        "start":  "15:55",
                        "end":  "17:35",
                        "title":  "思想道德与法治",
@@ -510,7 +169,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-23",
+                       "date":  "2026-12-07",
                        "start":  "10:00",
                        "end":  "11:40",
                        "title":  "大学体育（一）",
@@ -521,7 +180,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-23",
+                       "date":  "2026-12-07",
                        "start":  "14:00",
                        "end":  "15:40",
                        "title":  "高等数学A（一）",
@@ -532,7 +191,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-23",
+                       "date":  "2026-12-07",
                        "start":  "15:55",
                        "end":  "17:35",
                        "title":  "军事理论",
@@ -543,7 +202,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-23",
+                       "date":  "2026-12-07",
                        "start":  "19:30",
                        "end":  "21:05",
                        "title":  "晚自习",
@@ -554,7 +213,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-24",
+                       "date":  "2026-12-08",
                        "start":  "08:00",
                        "end":  "09:40",
                        "title":  "大学英语（一）",
@@ -565,7 +224,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-24",
+                       "date":  "2026-12-08",
                        "start":  "10:00",
                        "end":  "11:40",
                        "title":  "电路分析基础",
@@ -576,7 +235,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-24",
+                       "date":  "2026-12-08",
                        "start":  "14:00",
                        "end":  "15:40",
                        "title":  "思想道德与法治",
@@ -587,18 +246,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-24",
-                       "start":  "15:55",
-                       "end":  "17:35",
-                       "title":  "人工智能通识与应用",
-                       "location":  "宝实A407 计算机实验室五",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-24",
+                       "date":  "2026-12-08",
                        "start":  "19:30",
                        "end":  "21:05",
                        "title":  "晚自习",
@@ -609,7 +257,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-25",
+                       "date":  "2026-12-09",
                        "start":  "08:00",
                        "end":  "09:40",
                        "title":  "高等数学A（一）",
@@ -620,7 +268,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-25",
+                       "date":  "2026-12-09",
                        "start":  "10:00",
                        "end":  "11:40",
                        "title":  "人工智能通识与应用",
@@ -631,7 +279,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-25",
+                       "date":  "2026-12-09",
                        "start":  "19:30",
                        "end":  "21:05",
                        "title":  "晚自习",
@@ -642,40 +290,29 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-26",
+                       "date":  "2026-12-10",
                        "start":  "08:00",
                        "end":  "09:40",
-                       "title":  "大学英语（一）",
-                       "location":  "宝教一106",
+                       "title":  "思想道德与法治",
+                       "location":  "宝教三506",
                        "kind":  "class",
                        "reminder_minutes":  30,
                        "status":  "confirmed",
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-26",
-                       "start":  "10:00",
-                       "end":  "11:40",
-                       "title":  "形势与政策B",
-                       "location":  "宝教三202",
-                       "kind":  "class",
-                       "reminder_minutes":  30,
-                       "status":  "confirmed",
-                       "note":  ""
-                   },
-                   {
-                       "date":  "2026-11-26",
+                       "date":  "2026-12-10",
                        "start":  "14:00",
                        "end":  "15:40",
-                       "title":  "专业导论与学涯规划指导",
-                       "location":  "宝教三503",
+                       "title":  "电路分析基础",
+                       "location":  "宝实A407 计算机实验室五",
                        "kind":  "class",
                        "reminder_minutes":  30,
                        "status":  "confirmed",
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-26",
+                       "date":  "2026-12-10",
                        "start":  "15:55",
                        "end":  "17:35",
                        "title":  "计算机应用技术",
@@ -686,7 +323,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-26",
+                       "date":  "2026-12-10",
                        "start":  "19:30",
                        "end":  "21:05",
                        "title":  "晚自习",
@@ -697,7 +334,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-27",
+                       "date":  "2026-12-11",
                        "start":  "08:00",
                        "end":  "09:40",
                        "title":  "大学英语（一）",
@@ -708,7 +345,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-27",
+                       "date":  "2026-12-11",
                        "start":  "10:00",
                        "end":  "11:40",
                        "title":  "高等数学A（一）",
@@ -719,7 +356,18 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-27",
+                       "date":  "2026-12-11",
+                       "start":  "14:00",
+                       "end":  "15:40",
+                       "title":  "电路分析基础",
+                       "location":  "宝实A408 计算机实验室六",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-11",
                        "start":  "15:55",
                        "end":  "17:35",
                        "title":  "思想道德与法治",
@@ -730,7 +378,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-30",
+                       "date":  "2026-12-14",
                        "start":  "10:00",
                        "end":  "11:40",
                        "title":  "大学体育（一）",
@@ -741,7 +389,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-30",
+                       "date":  "2026-12-14",
                        "start":  "14:00",
                        "end":  "15:40",
                        "title":  "高等数学A（一）",
@@ -752,7 +400,7 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-30",
+                       "date":  "2026-12-14",
                        "start":  "15:55",
                        "end":  "17:35",
                        "title":  "军事理论",
@@ -763,7 +411,502 @@
                        "note":  ""
                    },
                    {
-                       "date":  "2026-11-30",
+                       "date":  "2026-12-14",
+                       "start":  "19:30",
+                       "end":  "21:05",
+                       "title":  "晚自习",
+                       "location":  "地点待班级通知",
+                       "kind":  "study",
+                       "reminder_minutes":  15,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-15",
+                       "start":  "08:00",
+                       "end":  "09:40",
+                       "title":  "大学英语（一）",
+                       "location":  "宝教一106",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-15",
+                       "start":  "10:00",
+                       "end":  "11:40",
+                       "title":  "电路分析基础",
+                       "location":  "宝教三503",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-15",
+                       "start":  "14:00",
+                       "end":  "15:40",
+                       "title":  "思想道德与法治",
+                       "location":  "宝教三607",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-15",
+                       "start":  "19:30",
+                       "end":  "21:05",
+                       "title":  "晚自习",
+                       "location":  "地点待班级通知",
+                       "kind":  "study",
+                       "reminder_minutes":  15,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-16",
+                       "start":  "08:00",
+                       "end":  "09:40",
+                       "title":  "高等数学A（一）",
+                       "location":  "宝教三501",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-16",
+                       "start":  "10:00",
+                       "end":  "11:40",
+                       "title":  "人工智能通识与应用",
+                       "location":  "宝教一406",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-16",
+                       "start":  "19:30",
+                       "end":  "21:05",
+                       "title":  "晚自习",
+                       "location":  "地点待班级通知",
+                       "kind":  "study",
+                       "reminder_minutes":  15,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-17",
+                       "start":  "08:00",
+                       "end":  "09:40",
+                       "title":  "思想道德与法治",
+                       "location":  "宝教三506",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-17",
+                       "start":  "14:00",
+                       "end":  "15:40",
+                       "title":  "电路分析基础",
+                       "location":  "宝实A407 计算机实验室五",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-17",
+                       "start":  "15:55",
+                       "end":  "17:35",
+                       "title":  "计算机应用技术",
+                       "location":  "宝实A407 计算机实验室五",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-17",
+                       "start":  "19:30",
+                       "end":  "21:05",
+                       "title":  "晚自习",
+                       "location":  "地点待班级通知",
+                       "kind":  "study",
+                       "reminder_minutes":  15,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-18",
+                       "start":  "10:00",
+                       "end":  "11:40",
+                       "title":  "高等数学A（一）",
+                       "location":  "宝教一306",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-18",
+                       "start":  "14:00",
+                       "end":  "15:40",
+                       "title":  "电路分析基础",
+                       "location":  "宝实A408 计算机实验室六",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-18",
+                       "start":  "15:55",
+                       "end":  "17:35",
+                       "title":  "思想道德与法治",
+                       "location":  "宝教三205",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-21",
+                       "start":  "10:00",
+                       "end":  "11:40",
+                       "title":  "大学体育（一）",
+                       "location":  "宝盖300米篮球场5",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-21",
+                       "start":  "14:00",
+                       "end":  "15:40",
+                       "title":  "高等数学A（一）",
+                       "location":  "宝教三501",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-21",
+                       "start":  "15:55",
+                       "end":  "17:35",
+                       "title":  "军事理论",
+                       "location":  "宝教二408",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-21",
+                       "start":  "19:30",
+                       "end":  "21:05",
+                       "title":  "晚自习",
+                       "location":  "地点待班级通知",
+                       "kind":  "study",
+                       "reminder_minutes":  15,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-22",
+                       "start":  "08:00",
+                       "end":  "09:40",
+                       "title":  "大学英语（一）",
+                       "location":  "宝教一106",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-22",
+                       "start":  "10:00",
+                       "end":  "11:40",
+                       "title":  "电路分析基础",
+                       "location":  "宝教三503",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-22",
+                       "start":  "14:00",
+                       "end":  "15:40",
+                       "title":  "思想道德与法治",
+                       "location":  "宝教三607",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-22",
+                       "start":  "19:30",
+                       "end":  "21:05",
+                       "title":  "晚自习",
+                       "location":  "地点待班级通知",
+                       "kind":  "study",
+                       "reminder_minutes":  15,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-23",
+                       "start":  "08:00",
+                       "end":  "09:40",
+                       "title":  "高等数学A（一）",
+                       "location":  "宝教三501",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-23",
+                       "start":  "10:00",
+                       "end":  "11:40",
+                       "title":  "人工智能通识与应用",
+                       "location":  "宝教一406",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-23",
+                       "start":  "19:30",
+                       "end":  "21:05",
+                       "title":  "晚自习",
+                       "location":  "地点待班级通知",
+                       "kind":  "study",
+                       "reminder_minutes":  15,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-24",
+                       "start":  "08:00",
+                       "end":  "09:40",
+                       "title":  "思想道德与法治",
+                       "location":  "宝教三506",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-24",
+                       "start":  "14:00",
+                       "end":  "15:40",
+                       "title":  "电路分析基础",
+                       "location":  "宝实A407 计算机实验室五",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-24",
+                       "start":  "15:55",
+                       "end":  "17:35",
+                       "title":  "计算机应用技术",
+                       "location":  "宝实A407 计算机实验室五",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-24",
+                       "start":  "19:30",
+                       "end":  "21:05",
+                       "title":  "晚自习",
+                       "location":  "地点待班级通知",
+                       "kind":  "study",
+                       "reminder_minutes":  15,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-25",
+                       "start":  "08:00",
+                       "end":  "09:40",
+                       "title":  "大学英语（一）",
+                       "location":  "宝实A504 语音室10",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-25",
+                       "start":  "10:00",
+                       "end":  "11:40",
+                       "title":  "高等数学A（一）",
+                       "location":  "宝教一306",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-25",
+                       "start":  "14:00",
+                       "end":  "15:40",
+                       "title":  "电路分析基础",
+                       "location":  "宝实A408 计算机实验室六",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-25",
+                       "start":  "15:55",
+                       "end":  "17:35",
+                       "title":  "思想道德与法治",
+                       "location":  "宝教三205",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-28",
+                       "start":  "10:00",
+                       "end":  "11:40",
+                       "title":  "大学体育（一）",
+                       "location":  "宝盖300米篮球场5",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-28",
+                       "start":  "14:00",
+                       "end":  "15:40",
+                       "title":  "高等数学A（一）",
+                       "location":  "宝教三501",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-28",
+                       "start":  "19:30",
+                       "end":  "21:05",
+                       "title":  "晚自习",
+                       "location":  "地点待班级通知",
+                       "kind":  "study",
+                       "reminder_minutes":  15,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-29",
+                       "start":  "08:00",
+                       "end":  "09:40",
+                       "title":  "大学英语（一）",
+                       "location":  "宝教一106",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-29",
+                       "start":  "10:00",
+                       "end":  "11:40",
+                       "title":  "电路分析基础",
+                       "location":  "宝教三503",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-29",
+                       "start":  "19:30",
+                       "end":  "21:05",
+                       "title":  "晚自习",
+                       "location":  "地点待班级通知",
+                       "kind":  "study",
+                       "reminder_minutes":  15,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-30",
+                       "start":  "08:00",
+                       "end":  "09:40",
+                       "title":  "高等数学A（一）",
+                       "location":  "宝教三501",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-30",
+                       "start":  "10:00",
+                       "end":  "11:40",
+                       "title":  "人工智能通识与应用",
+                       "location":  "宝教一406",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-30",
+                       "start":  "19:30",
+                       "end":  "21:05",
+                       "title":  "晚自习",
+                       "location":  "地点待班级通知",
+                       "kind":  "study",
+                       "reminder_minutes":  15,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-31",
+                       "start":  "14:00",
+                       "end":  "15:40",
+                       "title":  "电路分析基础",
+                       "location":  "宝教三402",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-31",
+                       "start":  "15:55",
+                       "end":  "17:35",
+                       "title":  "计算机应用技术",
+                       "location":  "宝实A407 计算机实验室五",
+                       "kind":  "class",
+                       "reminder_minutes":  30,
+                       "status":  "confirmed",
+                       "note":  ""
+                   },
+                   {
+                       "date":  "2026-12-31",
                        "start":  "19:30",
                        "end":  "21:05",
                        "title":  "晚自习",
